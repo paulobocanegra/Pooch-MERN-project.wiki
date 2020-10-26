@@ -1,4 +1,4 @@
-Group Members and responsibilities
+# Group Members and responsibilities
 
 * Juan Carlos **Team Lead**
 * Paulo Bocanegra  **Backend Lead** - Focused on data management and the api end-points of the app.
