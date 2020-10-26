@@ -1,9 +1,8 @@
 Welcome to the Pooch-MERN-project wiki!
 
-# Pooch SEdign Documents
+# Pooch Design Documents
 
-* MVP list
-* Schema 
-* Sample State
-* Frontend routes and components
-* Backend routes
+* Background and Overview
+* Funtionality and MVP
+* Group Members and Work Breakdown
+* Technologies and Technical Challenges
